@@ -1,6 +1,6 @@
 module github.com/ueckoken/discotp
 
-go 1.19
+go 1.25.0
 
 require (
 	github.com/bwmarrin/discordgo v0.29.0
@@ -23,6 +23,6 @@ require (
 	golang.org/x/crypto v0.0.0-20220525230936-793ad666bf5e // indirect
 	golang.org/x/exp v0.0.0-20220303212507-bbda1eaf7a17 // indirect
 	golang.org/x/sys v0.0.0-20220908164124-27713097b956 // indirect
-	golang.org/x/text v0.22.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
